@@ -97,7 +97,7 @@ py publish_github.py
 
 ## Android 版
 
-当前同步版本：Android 1.1.12（versionCode 23），在线及 APK 内置网页 1.2.8；Windows 包为 2026-11-03 验收版本。
+当前同步版本：Android 1.1.13（versionCode 24），在线及 APK 内置网页 1.2.8；Windows 包为 2026-12-16 版本。
 
 Android 版是同一 Finance 账本的手机入口：轻量原生壳内置网页界面，使用国内 CloudBase 数据通道；登录、记账、统计与电脑端使用同一账号和数据，正式账本仍由电脑端统一提交。
 
